@@ -34,7 +34,7 @@ dnf5 -y install fsearch
 dnf5 -y copr disable cboxdoerfer/fsearch
 
 # renovate: datasource=docker depName=ngrok/ngrok extractVersion=^(?<version>\d+\.\d+\.\d+)-debian$
-NGROK_VERSION=3.39.13
+NGROK_VERSION=3.39.14
 wget --hsts-file /tmp/.wget-hsts -O /tmp/ngrok.tar.gz "https://bin.equinox.io/c/bNyj1mQVY4c/ngrok-v3-${NGROK_VERSION}-linux-amd64.tgz"
 mkdir /tmp/ngrok-install
 tar -xf /tmp/ngrok.tar.gz -C /tmp/ngrok-install
@@ -53,5 +53,5 @@ dnf5 -y install "https://github.com/PancakeTAS/lsfg-vk/releases/download/${LSFG_
 
 # XPipe - TODO: Fix, yet another app that needs /opt/
 # renovate: datasource=github-releases depName=xpipe-io/xpipe
-XPIPE_VERSION=24.13
+XPIPE_VERSION=24.15
 dnf5 -y install "https://github.com/xpipe-io/xpipe/releases/download/${XPIPE_VERSION}/xpipe-installer-linux-x86_64.rpm"

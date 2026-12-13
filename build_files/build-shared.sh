@@ -48,7 +48,7 @@ dnf5 -y install telnet
 
 # Install ventoy
 dnf5 -y copr enable caiobruno/fedora-packages
-dnf5 -y install ventoy
+dnf5 -y install ventoy-bin
 dnf5 -y copr disable caiobruno/fedora-packages
 
 # Enable services

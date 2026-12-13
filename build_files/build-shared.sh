@@ -70,7 +70,7 @@ dnf5 -y --setopt=install_weak_deps=False install \
 
 # Install ZSH configuration
 cd /usr/share
-git clone https://code.pztrn.name/misc/zsh-config.git
+git clone https://github.com/pztrn/zsh-config.git
 
 # Load iptable_nat module for docker-in-docker.
 # See:
